@@ -157,6 +157,7 @@ Table of Contents
 * [Telegram Botlist](https://t.me/botlist) - A bot list for Telegram.
 * [Mayo Bot List](https://botlist.space/) - An unofficial list of discord bots.
 * [Terminal Bot List](https://ls.terminal.ink/) - An unofficial list of discord bots.
+* [Cyber Collector](https://t.me/cybercollectorbot) - Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube+Shorts, X/Twitter, Facebook videos. No signup, no ads.
 
 ## Tutorials
 * [The Complete Beginner’s Guide To Chatbots](https://chatbotsmagazine.com/the-complete-beginner-s-guide-to-chatbots-8280b7b906ca).
