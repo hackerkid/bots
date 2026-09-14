@@ -133,6 +133,7 @@ Table of Contents
 
 ###### Lua
 * [Discordia](https://github.com/SinisterRectus/Discordia)
+* [discord.lua](https://github.com/filispeen/discord.lua)
 
 ###### Go
 * [Discordgo](https://github.com/bwmarrin/discordgo)
