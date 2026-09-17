@@ -3,7 +3,7 @@
 </p>
 <br>
 
-<p align="center"><a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width:100%;"></a> <a href="http://makeapullrequest.com" rel="nofollow"><img src="https://camo.githubusercontent.com/a34cfbf37ba6848362bf2bee0f3915c2e38b1cc1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5052732d77656c636f6d652d627269676874677265656e2e7376673f7374796c653d666c61742d737175617265" alt="PRs Welcome" data-canonical-src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" style="max-width:100%;"></a> <a href="https://gitter.im/hackerkid/bots?utm_source=badge&amp;utm_medium=badge&amp;utm_campaign=pr-badge&amp;utm_content=badge" rel="nofollow"><img src="https://camo.githubusercontent.com/fe6988d65fff4cc1047f3dad8af636bb523c6ef1/68747470733a2f2f6261646765732e6769747465722e696d2f6861636b65726b69642f626f74732e737667" alt="Join the chat at https://gitter.im/hackerkid/bots" data-canonical-src="https://badges.gitter.im/hackerkid/bots.svg" style="max-width:100%;"></a></p>
+<p align="center"><a href="https://github.com/sindresorhus/awesome"><img src="https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667" alt="Awesome" data-canonical-src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" style="max-width:100%;"></a> <a href="http://makeapullrequest.com" rel="nofollow"><img src="https://camo.githubusercontent.com/a34cfbf37ba6848362bf2bee0f3915c2e38b1cc1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5052732d77656c636f6d652d627269676874677265656e2e7376673f7374796c653d666c61742d737175617265" alt="PRs Welcome" data-canonical-src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" style="max-width:100%;"></a></p>
 
 <br>
 <h1  align="center">
@@ -24,6 +24,7 @@ Table of Contents
 - [Bot Stores](#bot-stores)
 - [Tutorials](#tutorials)
 - [Communities](#communities)
+- [Conferences](#conferences)
 - [Developers](#developers)
 - [Testing](#testing)
 
@@ -33,12 +34,10 @@ Table of Contents
 * [Slack](https://api.slack.com/bot-users)
 * [Discord](https://blog.discordapp.com/the-robot-revolution-has-unofficially-begun/)
 * [Telegram](https://core.telegram.org/bots/api)
-* [Kik](https://dev.kik.com/#/home)
 * [Zulip](https://zulip.com/integrations/)
 * [HipChat](https://developer.atlassian.com/hipchat/getting-started)
-* [Skype](https://developer.microsoft.com/en-us/skype/bots)
-* [Cisco Spark](https://developer.ciscospark.com/getting-started.html)
-* [Microsoft Bot Framework](https://dev.botframework.com/)
+* [Cisco Webex](https://developer.webex.com/)
+* [Microsoft Bot Framework](https://learn.microsoft.com/en-us/azure/bot-service/)
 * [WeChat](https://admin.wechat.com/)
 * [VKontakte](https://new.vk.com/dev/bizmessages)
 * [Hangouts Chat](https://developers.google.com/hangouts/chat/concepts/)
@@ -54,8 +53,6 @@ Table of Contents
 * [Dexter](https://rundexter.com/app/spreadsheet-bot) - Get a Slack bot that responds with answers from your own Google Sheet.
 * [Converse AI](http://www.converse.ai/) - Respond to customer questions instantly with intelligent chatbot technology.
 * [Gupshup](https://www.gupshup.io/developer/home) - Easiest & fastest way to build & deploy your bots on any channel.
-* [Haven OnDemand](https://dev.havenondemand.com/apis) - They are similar APIs as that of watson, but far well documented   and have a freemium version.
-* [Recast.AI](https://recast.ai) - Collaborative Bot Platform for developers: build conversational bots easily.
 * [ChatterBot](https://github.com/gunthercox/ChatterBot) - Machine-learning based conversational dialog engine build in Python
 * [Google Cloud Platform](https://cloud.google.com/natural-language) - Use sentiment analysis on a block of text to add decision tree logic for a conversation bot.
 * [Messenger Demo Viewer](https://messenger-demo-viewer.kilianvalkhof.com/) - Demo FB Messenger bots without showing personal chats
@@ -71,7 +68,6 @@ Table of Contents
 * [Bot Society](https://www.botsociety.io) - Bot conversation Mockups for presentation and demo.
 * [Bot Sketch](https://dribbble.com/shots/2674603-Facebook-Messenger-UI-Kit-for-Chatbots-Sketch) - Sketch Chatbot UI (Mac Only)
 * [Botframe](https://botframe.com) - a playground to design bots (conversation mockups).
-* [Botmock](https://botmock.com) - Create conversation flows and interactive prototypes from a simple drag and drop editor, then share or test those prototypes and get feedback in one centralized location.
 * [BotStar](https://www.botstar.com) - A fullfledged chatbot platform but the visual editor can be used as a mockup tool as well.
 
 
@@ -137,26 +133,18 @@ Table of Contents
 ###### Go
 * [Discordgo](https://github.com/bwmarrin/discordgo)
 
-### Kik
-* [Python](https://github.com/kikinteractive/kik-python)
-* [Node.JS](https://github.com/kikinteractive/kik-node)
-
-
 ## Bot Stores
 * [There is a bot for that](https://thereisabotforthat.com) - Search engine for bots
 * [ChatBottle](https://chatbottle.co/) - Chatbots search engine
 * [BotList](https://botlist.co/) - An App Store For Bots.
-* [Slack Store](https://slack.com/apps) - The official Slack bot store.
+* [Slack Marketplace](https://slack.com/marketplace) - The official Slack bot store.
 * [Telegram Store](https://storebot.me/) - The unofficial Telegram bot store.
 * [Product Hunt](https://www.producthunt.com/topics/bots) - Product Hunt bot list.
 * [Dashbot](http://www.dashbot.io/bots) - Dashbot bot directory.
-* [Skype Bot Directory](https://bots.botframework.com/) - The official list of skype bots by Microsoft Bot Framework
-* [Teamchat](http://www.teamchat.com/en/bot-store/) - Bot store by teamchat.
 * [Discord Bots](https://bots.discord.pw/) - An unofficial list of discord bots.
 * [Discord Bot List](https://discordbots.org/) - An unofficial list of discord bots.
 * [Telegram Botlist](https://t.me/botlist) - A bot list for Telegram.
 * [Mayo Bot List](https://botlist.space/) - An unofficial list of discord bots.
-* [Terminal Bot List](https://ls.terminal.ink/) - An unofficial list of discord bots.
 
 ## Tutorials
 * [The Complete Beginner’s Guide To Chatbots](https://chatbotsmagazine.com/the-complete-beginner-s-guide-to-chatbots-8280b7b906ca).
@@ -164,9 +152,7 @@ Table of Contents
 * [How to create a chatbot without coding a single line](https://chatbotsmagazine.com/how-to-create-a-chatbot-without-coding-a-single-line-e716840c7245#.kimh0igkz)
 * [How To Build Bots for Messenger.](https://developers.facebook.com/blog/post/2016/04/12/bots-for-messenger/)
 * [Creating A Chat Bot.](https://medium.freecodecamp.com/creating-a-chat-bot-42861e6a2acd#.32hmkqfq7)
-* [A Beginner’s Guide To Your First Bot.](https://slackhq.com/a-beginners-guide-to-your-first-bot)
 * [Pair Programming a Facebook Messenger Bot.](https://www.youtube.com/watch?v=zFO1cRr5-qY)
-* [Facebook Chatbot Tutorial](https://github.com/AdrianKrebs/facebook-chatbot-tutorial)
 * [Design Framework For Chatbots](https://chatbotsmagazine.com/design-framework-for-chatbots-aa27060c4ea3)
 * [UX of Chatbots](http://uxofchatbots.com/)
 
@@ -191,7 +177,6 @@ Table of Contents
 
 ## Testing
 * [ChatbotTest](http://chatbottest.com/) - Chatbottest is an open source guide that helps you identify chatbot's design issues under 7 different categories.
-* [BotTesting](http://bottesting.co/) - Test your bot! Send your email and bot link to us, we’ll examine your bot’s performance and usability
 
 ## License
 
